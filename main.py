@@ -5,3 +5,5 @@ print("git add .")
 print(".gitignore")
 print("conflict")
 print("pr")
+
+print("commit")
