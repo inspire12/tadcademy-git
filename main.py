@@ -1,5 +1,5 @@
 print("hi")
 print("welcome")
 print("git init")
-print("git add main.py")
+print("git add .")
 print(".gitignore")
