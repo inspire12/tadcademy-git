@@ -1,7 +1,7 @@
 print("hi")
 print("welcome")
 print("git init")
-print("git add main.py")
+print("conflict")
 print(".gitignore")
 print("conflict")
 print("pr")
